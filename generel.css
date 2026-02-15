@@ -1,0 +1,166 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 0 0.5rem;
+}
+
+/*************MENU***************/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #76685a;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 70px;
+  height: 70px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #81e8eea5;
+}
+
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
+
+/*************FOOTER*********************/
+
+footer {
+  margin-top: 100px;
+  width: 100%;
+  padding: 20px;
+  background: #76685aa0;
+}
+
+/**********************FONTS******************/
+
+h1 {
+  color: #593513;
+  font-family: "Lexend Deca";
+  font-size: 45px;
+  font-weight: 200;
+  margin-bottom: 20px;
+}
+h2 {
+  color: #593513;
+  font-family: "Lexend Deca";
+  font-size: 33px;
+  font-weight: 200;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #593513;
+  font-family: "Lexend Deca";
+  font-size: 22px;
+  font-weight: 200;
+}
+
+p {
+  color: #76685a;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-wrap: pretty;
+  margin-bottom: 8px;
+}
+
+/****************STYLE*************/
+
+.statistik {
+  font-weight: bold;
+  color: #76685a;
+  border-right: #593513;
+  border-bottom: #593513;
+  border-left: #593513;
+  border-top: #593513;
+  border-width: 10px;
+}
+.bodystyle {
+  margin: auto;
+  padding: 20px;
+}
+
+body {
+  background-color: #c8dbe3;
+}
+
+.width {
+  max-width: 65ch;
+}
+
+.grid_1-1-1-1 img {
+  margin: 10px;
+}
+
+footer {
+  margin-top: 40px;
+}
+
+.lavet_af {
+  color: rgb(199, 187, 177);
+  text-align: center;
+}
+
+dl {
+  border: 3px solid burlywood;
+  text-align: center;
+}
+dd {
+  text-align: center;
+}
+
+.computer_liste {
+  list-style-type: none;
+  color: #76685a;
+}
